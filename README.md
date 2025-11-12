@@ -6,7 +6,7 @@
 - train_model.py — Treinamento IsolationForest
 - dataset_sample.csv — Exemploooo
 
-## ✅ Passos
+## ✅ Passoss
 
 ### 1️⃣ Subir firmware para o ESP32
 - Abra o .ino no Arduino IDE
