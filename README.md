@@ -4,7 +4,7 @@
 - SmartHealth_ESP32_MAX30102.ino — Firmware ESP32
 - backend.py — Backend MQTT + InfluxDB + Anomalias
 - train_model.py — Treinamento IsolationForest
-- dataset_sample.csv — Exemplo
+- dataset_sample.csv — Exemploooo
 
 ## ✅ Passos
 
